@@ -3,12 +3,14 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Projects by Pranjali Singh across ML, systems, graph data, and full-stack engineering.">
+    <meta name="description" content="Research and projects by Pranjali Singh across Bayesian optimization, audio signal processing, computer vision, NLP, HPC and full-stack engineering.">
     <title>Projects | Pranjali Singh</title>
+    <link rel="canonical" href="https://pr030304.github.io/projects.html">
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="assets/styles.css">
   </head>
   <body>
+    <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <nav class="nav" aria-label="Primary navigation">
         <a class="brand" href="index.html"><span class="brand-mark">PS</span><span>Pranjali Singh</span></a>
@@ -17,6 +19,7 @@
         </button>
         <div class="nav-links" id="nav-links">
           <a href="index.html">Home</a>
+          <a href="index.html#research">Research</a>
           <a href="projects.html">Projects</a>
           <a href="blog.html">Blog</a>
           <a href="assets/resume/Pranjali_Singh_Resume.pdf">Resume</a>
@@ -24,31 +27,54 @@
       </nav>
     </header>
 
-    <main>
+    <main id="main">
       <section class="page-hero section">
-        <p class="eyebrow">Projects</p>
-        <h1>Work that spans models, systems, and product surfaces.</h1>
+        <p class="eyebrow">Research experience &amp; projects</p>
+        <h1>Work that spans models, systems, and real hardware.</h1>
         <p>
-          A focused selection from coursework, research, and independent builds. Each project is written for recruiters
-          and engineers who want the shape of the problem, the technical decisions, and the measurable outcome.
+          A focused selection from research, coursework, and independent builds. Each entry gives the shape of the
+          problem, the technical decisions, and the measurable outcome, with a link to the code.
         </p>
       </section>
 
-      <section class="section project-list">
+      <section class="section project-list" id="research">
+        <div class="section-heading">
+          <p class="section-kicker">Research</p>
+          <h2>Research experience</h2>
+        </div>
         <article class="project-detail">
           <div>
-            <p class="tag">PyTorch · NLP · Search</p>
-            <h2>Low-Resource Machine Translation System</h2>
+            <p class="tag">Bayesian Optimization · Gaussian Processes</p>
+            <h2>Geometry-Aware Bayesian Optimization</h2>
           </div>
           <p>
-            Built a Transformer-based multilingual translation model with a custom BPE tokenizer that reduced vocabulary
-            size 6x and avoided out-of-vocabulary tokens for agglutinative Indic languages.
+            Undergraduate research with Dr. Sayak Ray Chowdhury (CSE, IIT Kanpur). Designed a Gaussian Process-based
+            Bayesian optimization framework with UCB acquisition and geometry-aware kernels for rotated and anisotropic
+            black-box objective functions.
           </p>
           <ul>
-            <li>Trained a unified model on 149K parallel sentences using language-tag prefixes.</li>
-            <li>Implemented beam search with length normalization and repetition penalty.</li>
-            <li>Reported BLEU 0.212, chrF++ 0.471, and ROUGE-L 0.413.</li>
+            <li>Developed a geometry-aware Matrix-SE kernel that learns the objective function's geometry.</li>
+            <li>Targeted efficient neural-network hyperparameter optimization.</li>
+            <li>Achieved lower regret and variance than the standard Squared Exponential kernel on rotated and anisotropic benchmarks.</li>
           </ul>
+          <a class="text-link" href="https://github.com/Pr030304/BayesianOptimization">Code on GitHub</a>
+        </article>
+
+        <article class="project-detail">
+          <div>
+            <p class="tag">Array Signal Processing · Deep Learning</p>
+            <h2>Sound Source Localization with TransMUSIC</h2>
+          </div>
+          <p>
+            Undergraduate research with Dr. Rajesh M. Hegde (EE, IIT Kanpur). Estimated the direction of arrival of
+            multiple simultaneous sound sources with microphone arrays.
+          </p>
+          <ul>
+            <li>Implemented multi-source (2-5) DOA estimation using TransMUSIC with low-rank subspace decomposition on uniform linear arrays in SciPy.</li>
+            <li>Generated synthetic spherical-harmonics datasets of multi-source signals in MATLAB.</li>
+            <li>Trained and validated deep-learning models for DOA and number-of-sources estimation.</li>
+          </ul>
+          <a class="text-link" href="https://github.com/Pr030304/Sound-Source-Localization-using-TransMUSIC">Code on GitHub</a>
         </article>
 
         <article class="project-detail">
@@ -57,30 +83,41 @@
             <h2>Unsupervised Domain Adaptation for Salient Object Detection</h2>
           </div>
           <p>
-            Used Meta's Segment Anything Model as a foundation model for cross-domain salient object detection, then
-            generated high-quality pseudo-labels for target-domain images.
+            Summer research with Dr. Koteswar Rao Jerripothula (EE, IIT Kanpur). Used Meta's Segment Anything Model as a
+            foundation model for cross-domain salient object detection, then generated high-quality pseudo-labels for
+            target-domain images.
           </p>
           <ul>
             <li>Created a cosine similarity and KNN retrieval pipeline for top-10 cross-domain image transfer.</li>
             <li>Customized Personalized SAM to generate binary masks for 1000+ target images.</li>
             <li>Reached 96% pseudo-label accuracy with ensemble aggregation.</li>
           </ul>
+          <a class="text-link" href="https://github.com/Pr030304/UDASOD">Code on GitHub</a>
         </article>
+      </section>
+
+      <section class="section project-list" id="projects">
+        <div class="section-heading">
+          <p class="section-kicker">Projects</p>
+          <h2>Course and independent projects</h2>
+        </div>
 
         <article class="project-detail">
           <div>
-            <p class="tag">MPI · C/C++ · Distributed Systems</p>
-            <h2>Parallel Computing Workloads</h2>
+            <p class="tag">PyTorch · NLP</p>
+            <h2>Low-Resource Machine Translation System</h2>
           </div>
           <p>
-            Implemented distributed communication patterns and a 3D stencil computation framework with halo exchange,
-            domain decomposition, and non-blocking communication.
+            Course project (CS779, Dr. Ashutosh Modi). Built a Transformer-based multilingual translation model with a
+            custom BPE tokenizer that reduced vocabulary size 6x and avoided out-of-vocabulary tokens for agglutinative
+            Indic languages.
           </p>
           <ul>
-            <li>Built point-to-point communication flows with MPI Send and MPI Recv.</li>
-            <li>Optimized distributed isovalue counting and stencil computations.</li>
-            <li>Analyzed runtime and scalability across process-grid configurations.</li>
+            <li>Trained a unified model on 149K parallel sentences using language-tag prefixes.</li>
+            <li>Implemented beam search with length normalization and repetition penalty.</li>
+            <li>Reported BLEU 0.212, chrF++ 0.471, and ROUGE-L 0.413.</li>
           </ul>
+          <a class="text-link" href="https://github.com/Pr030304/NMT">Code on GitHub</a>
         </article>
 
         <article class="project-detail">
@@ -89,14 +126,32 @@
             <h2>Speech Emotion Recognition</h2>
           </div>
           <p>
-            Developed a Transformer-based speech emotion classifier with closed-set and open-set recognition for novel
-            emotion detection.
+            Course project (EE698R, Dr. Vipul Arora). Developed a Transformer-based speech emotion classifier with
+            closed-set and open-set recognition for novel emotion detection.
           </p>
           <ul>
             <li>Achieved 97.2% closed-set classification accuracy.</li>
             <li>Used Mahalanobis-OpenMax scoring and entropy uncertainty for outlier detection.</li>
             <li>Reduced Expected Calibration Error by more than 85% with temperature scaling.</li>
           </ul>
+          <a class="text-link" href="https://github.com/Pr030304/Wav2Vec2-Based-Speech-Emotion-Classifier">Code on GitHub</a>
+        </article>
+
+        <article class="project-detail">
+          <div>
+            <p class="tag">MPI · C/C++ · HPC</p>
+            <h2>Distributed 3D Stencil Computation</h2>
+          </div>
+          <p>
+            Course project with Dr. Preeti Malakar. Implemented a 3D stencil computation framework with domain
+            decomposition, halo exchange, and non-blocking communication.
+          </p>
+          <ul>
+            <li>Used non-blocking 6-face halo exchanges (Isend/Irecv) to overlap communication with computation.</li>
+            <li>Optimized distributed isovalue counting and d-point neighbour averaging across time steps.</li>
+            <li>Benchmarked on the PARAM Rudra supercomputer with SLURM across 32-96 processes and varying data sizes.</li>
+          </ul>
+          <a class="text-link" href="https://github.com/Pr030304/CS633---Parallel-Computing">Code on GitHub</a>
         </article>
 
         <article class="project-detail">
@@ -105,8 +160,8 @@
             <h2>Travelly</h2>
           </div>
           <p>
-            Built a full-stack travel expense and itinerary platform with modular REST APIs, Firebase-authenticated
-            access, protected group workflows, and route planning integrations.
+            Course project (CS253, Dr. Indranil Saha). Built a full-stack travel expense and itinerary platform with
+            modular REST APIs, Firebase-authenticated access, protected group workflows, and route planning integrations.
           </p>
           <ul>
             <li>Supported equal and custom splits, multi-currency balances, settlements, and debt simplification.</li>
@@ -114,23 +169,17 @@
             <li>Added distance-based stop optimization and OpenRouteService summaries.</li>
           </ul>
         </article>
-
-        <article class="project-detail">
-          <div>
-            <p class="tag">Bayesian Optimization · Gaussian Processes</p>
-            <h2>Geometry-Aware Bayesian Optimization</h2>
-          </div>
-          <p>
-            Designed a Gaussian Process-based Bayesian optimization framework with UCB acquisition and geometry-aware
-            kernels for rotated and anisotropic black-box objective functions.
-          </p>
-        </article>
       </section>
     </main>
 
     <footer class="footer">
       <p>© <span id="year"></span> Pranjali Singh</p>
-      <div><a href="mailto:pran03prygrj@gmail.com">Email</a><a href="index.html#contact">Contact</a></div>
+      <div>
+        <a href="mailto:pran03prygrj@gmail.com">Email</a>
+        <a href="https://github.com/Pr030304">GitHub</a>
+        <a href="blog.html">Blog</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
     </footer>
     <script src="assets/main.js"></script>
   </body>

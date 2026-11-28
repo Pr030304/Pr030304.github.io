@@ -4,10 +4,10 @@ Static personal portfolio for GitHub Pages.
 
 ## Structure
 
-- `index.html` - landing page, about, experience, featured projects, contact
-- `projects.html` - detailed project portfolio
-- `blog.html` - blog index
-- `blog/first-post.html` - starter post template
+- `index.html` - landing page, about, experience, research, featured projects, achievements, contact
+- `projects.html` - detailed research and project portfolio with code links
+- `blog.html` - blog index (linked from the navigation; posts coming soon)
+- `blog/first-post.html` - starter post template (unlinked draft, `noindex`)
 - `assets/styles.css` - shared responsive styling
 - `assets/main.js` - mobile nav and active-link behavior
 - `assets/resume/Pranjali_Singh_Resume.pdf` - downloadable resume
